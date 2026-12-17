@@ -15,6 +15,7 @@ from telegram.ext import (
 
 # === НАСТРОЙКИ ===
 import os
+import os
 BOT_TOKEN = os.environ.get("BOT_TOKEN")
 SUPABASE_URL = os.environ.get("SUPABASE_URL")
 SUPABASE_KEY = os.environ.get("SUPABASE_KEY")
